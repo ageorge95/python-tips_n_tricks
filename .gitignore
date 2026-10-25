@@ -2,3 +2,5 @@
 *.pyc
 /venv
 activate.bat
+/activate.ps1
+/activate.sh
